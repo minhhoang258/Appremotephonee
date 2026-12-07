@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.GameLinkPro" parent="Theme.AppCompat.NoActionBar">
+        <item name="colorPrimary">#3B82F6</item>
+        <item name="colorPrimaryDark">#0C0F18</item>
+        <item name="colorAccent">#10B981</item>
+        <item name="android:windowBackground">#0C0F18</item>
+        <item name="android:statusBarColor">#0C0F18</item>
+    </style>
+</resources>
